@@ -1,0 +1,36 @@
+# Gitignore for Smart Stadium Assistant
+# PromptWars Challenge 4 - FIFA World Cup 2026
+
+# ── Frontend ──
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ── Backend ──
+backend/target/
+backend/.mvn/
+backend/*.jar
+backend/*.war
+
+# ── Environment & Secrets ──
+.env
+*.env
+*.env.*
+application-local.properties
+
+# ── IDE ──
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──
+*.log
+logs/
